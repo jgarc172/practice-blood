@@ -1,8 +1,0 @@
-namespace minimum_program
-
-pub fn main() {
-}
-
-test "minimum program" {
-    assert true
-}
