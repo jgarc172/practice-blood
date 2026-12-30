@@ -1,7 +1,7 @@
 # practice-blood
 
 A sequence of small Blood exercises, ordered from simplest to most complex.
-Each exercise introduces Blood concepts through a small, runnable example.
+Each exercise introduces Blood concepts through a small example.
 
 ## Requirements
 
@@ -11,10 +11,11 @@ Each exercise introduces Blood concepts through a small, runnable example.
 
 Work through these exercises from simplest to most complex. Each exercise
 contains an `example.md` that describes the exercise, lists new concepts, and
-shows commands to test, build, and run it from the workspace root:
+shows relevant validation, test, build, or run commands from the workspace
+root:
 
 1. **[minimum-program](minimum-program/)** ([example](minimum-program/example.md)) - Explore a minimal Blood program that runs without producing output.
-2. **minimum-package** - Create an empty Blood package.
+2. **[minimum-package](minimum-package/)** ([example](minimum-package/example.md)) - Explore a valid package with no entry point, functions, or types.
 3. **hello-modules** - Import a package and test a library function.
 4. **echo** - Prompt for a line and echo it.
 5. **args** - Read and validate command-line arguments.
