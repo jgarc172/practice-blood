@@ -1,0 +1,8 @@
+namespace minimum_program
+
+pub fn main() {
+}
+
+test "main runs" {
+    main()
+}
